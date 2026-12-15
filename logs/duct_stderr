@@ -1,0 +1,211 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:19:47,824 [    INFO] Validating 179 files
+2026-12-15 02:20:15,394 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:15,449 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:18,928 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:27,030 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:31,851 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:33,314 [    INFO] [1/179] sub-YT084/sub-YT084_ses-20191205T140516_behavior.nwb: OK
+2026-12-15 02:20:33,316 [    INFO] [2/179] sub-YT084/sub-YT084_ses-20191023T170648_behavior.nwb: OK
+2026-12-15 02:20:36,359 [    INFO] [3/179] sub-YT084/sub-YT084_ses-20191021T175617_behavior.nwb: OK
+2026-12-15 02:20:36,858 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:39,251 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:20:47,394 [    INFO] [4/179] sub-YT084/sub-YT084_ses-20191209T135413_behavior.nwb: OK
+2026-12-15 02:20:47,926 [    INFO] [5/179] sub-YT084/sub-YT084_ses-20200201T173759_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:20:59,175 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:09,110 [    INFO] [6/179] sub-YT084/sub-YT084_ses-20191028T171728_behavior.nwb: OK
+2026-12-15 02:21:19,859 [    INFO] [7/179] sub-YT084/sub-YT084_ses-20200206T153648_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:21:46,291 [    INFO] [8/179] sub-YT084/sub-YT084_ses-20200202T162019_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:22:21,792 [    INFO] [9/179] sub-YT084/sub-YT084_ses-20191208T154029_behavior.nwb: OK
+2026-12-15 02:22:23,687 [    INFO] [10/179] sub-YT084/sub-YT084_ses-20191204T142904_behavior.nwb: OK
+2026-12-15 02:22:29,472 [    INFO] [11/179] sub-YT084/sub-YT084_ses-20200103T145308_behavior.nwb: OK
+2026-12-15 02:22:30,929 [    INFO] [12/179] sub-YT084/sub-YT084_ses-20191211T130525_behavior.nwb: OK
+2026-12-15 02:22:32,575 [    INFO] [13/179] sub-YT084/sub-YT084_ses-20191231T164249_behavior.nwb: OK
+2026-12-15 02:22:33,335 [    INFO] [14/179] sub-YT084/sub-YT084_ses-20200124T170120_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:23:04,116 [    INFO] [15/179] sub-YT084/sub-YT084_ses-20191102T155439_behavior.nwb: OK
+2026-12-15 02:23:04,981 [    INFO] [16/179] sub-YT084/sub-YT084_ses-20191101T160056_behavior.nwb: OK
+2026-12-15 02:23:32,564 [    INFO] [17/179] sub-YT084/sub-YT084_ses-20191206T172310_behavior.nwb: OK
+2026-12-15 02:23:43,884 [    INFO] [18/179] sub-YT084/sub-YT084_ses-20191030T162643_behavior.nwb: OK
+2026-12-15 02:23:51,311 [    INFO] [19/179] sub-YT084/sub-YT084_ses-20191022T175012_behavior.nwb: OK
+2026-12-15 02:24:08,298 [    INFO] [20/179] sub-YT084/sub-YT084_ses-20191031T154309_behavior.nwb: OK
+2026-12-15 02:24:09,379 [    INFO] [21/179] sub-YT084/sub-YT084_ses-20200207T153525_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:24:12,047 [    INFO] [22/179] sub-YT084/sub-YT084_ses-20200203T174908_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:24:12,274 [    INFO] [23/179] sub-YT084/sub-YT084_ses-20191219T162321_behavior.nwb: OK
+2026-12-15 02:24:27,214 [    INFO] [24/179] sub-YT084/sub-YT084_ses-20191020T164650_behavior.nwb: OK
+2026-12-15 02:24:34,304 [    INFO] [25/179] sub-YT084/sub-YT084_ses-20200129T164212_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:24:41,013 [    INFO] [26/179] sub-JL005/sub-JL005_ses-20190721T151544_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:26:01,408 [    INFO] [27/179] sub-YT084/sub-YT084_ses-20200210T162740_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:26:33,219 [    INFO] [28/179] sub-JL005/sub-JL005_ses-20190716T160506_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:26:37,823 [    INFO] [29/179] sub-JL005/sub-JL005_ses-20190723T130529_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:27:21,359 [    INFO] [30/179] sub-EF0150/sub-EF0150_ses-20190318T164404_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:27:34,963 [    INFO] [31/179] sub-EF0150/sub-EF0150_ses-20190317T172552_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:27:38,608 [    INFO] [32/179] sub-EF0148/sub-EF0148_ses-20190301T143102_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:27:42,501 [    INFO] [33/179] sub-EF0150/sub-EF0150_ses-20190223T143451_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:27:44,565 [    INFO] [34/179] sub-EF0150/sub-EF0150_ses-20190302T144515_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:27:52,735 [    INFO] [35/179] sub-EF0150/sub-EF0150_ses-20190224T173055_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:27:55,941 [    INFO] [36/179] sub-EF0150/sub-EF0150_ses-20190315T144710_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:28:13,762 [    INFO] [37/179] sub-EF0148/sub-EF0148_ses-20190304T141057_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:28:24,443 [    INFO] [38/179] sub-EF0150/sub-EF0150_ses-20190316T153809_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:28:47,871 [    INFO] [39/179] sub-YT085/sub-YT085_ses-20191222T160226_behavior.nwb: OK
+2026-12-15 02:28:56,726 [    INFO] [40/179] sub-YT085/sub-YT085_ses-20191207T163927_behavior.nwb: OK
+2026-12-15 02:28:59,188 [    INFO] [41/179] sub-EF0148/sub-EF0148_ses-20190228T152623_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:29:17,638 [    INFO] [42/179] sub-YT085/sub-YT085_ses-20200308T133255_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:29:19,309 [    INFO] [43/179] sub-EF0148/sub-EF0148_ses-20190305T143046_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:29:25,606 [    INFO] [44/179] sub-YT085/sub-YT085_ses-20191216T114842_behavior.nwb: OK
+2026-12-15 02:29:28,112 [    INFO] [45/179] sub-YT085/sub-YT085_ses-20191218T125311_behavior.nwb: OK
+2026-12-15 02:29:35,208 [    INFO] [46/179] sub-EF0147/sub-EF0147_ses-20190204T144339_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:29:36,144 [    INFO] [47/179] sub-EF0147/sub-EF0147_ses-20190206T150628_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:29:40,357 [    INFO] [48/179] sub-EF0148/sub-EF0148_ses-20190306T134049_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:29:49,783 [    INFO] [49/179] sub-YT085/sub-YT085_ses-20191205T151455_behavior.nwb: OK
+2026-12-15 02:30:31,703 [    INFO] [50/179] sub-YT085/sub-YT085_ses-20191226T131922_behavior.nwb: OK
+2026-12-15 02:30:32,939 [    INFO] [51/179] sub-YT085/sub-YT085_ses-20200108T161713_behavior.nwb: OK
+2026-12-15 02:30:33,653 [    INFO] [52/179] sub-YT085/sub-YT085_ses-20191231T114108_behavior.nwb: OK
+2026-12-15 02:30:36,229 [    INFO] [53/179] sub-YT085/sub-YT085_ses-20200103T170555_behavior.nwb: OK
+2026-12-15 02:30:43,295 [    INFO] [54/179] sub-YT085/sub-YT085_ses-20200310T113706_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:30:52,245 [    INFO] [55/179] sub-YT085/sub-YT085_ses-20200313T134901_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:30:53,511 [    INFO] [56/179] sub-YT085/sub-YT085_ses-20200322T133303_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:30:59,665 [    INFO] [57/179] sub-YT085/sub-YT085_ses-20200311T154301_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:30:59,829 [    INFO] [58/179] sub-YT085/sub-YT085_ses-20191215T155912_behavior.nwb: OK
+2026-12-15 02:31:16,086 [    INFO] [59/179] sub-YT085/sub-YT085_ses-20200320T152423_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:31:33,740 [    INFO] [60/179] sub-YT080/sub-YT080_ses-20190514T111457_behavior.nwb: OK
+2026-12-15 02:31:36,322 [    INFO] [61/179] sub-YT085/sub-YT085_ses-20191212T155508_behavior.nwb: OK
+2026-12-15 02:31:38,158 [    INFO] [62/179] sub-YT085/sub-YT085_ses-20191213T133401_behavior.nwb: OK
+2026-12-15 02:31:42,205 [    INFO] [63/179] sub-YT085/sub-YT085_ses-20191211T153227_behavior.nwb: OK
+2026-12-15 02:31:48,456 [    INFO] [64/179] sub-YT080/sub-YT080_ses-20190512T155024_behavior.nwb: OK
+2026-12-15 02:32:00,514 [    INFO] [65/179] sub-YT085/sub-YT085_ses-20200316T151037_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:32:08,830 [    INFO] [66/179] sub-YT080/sub-YT080_ses-20190506T105540_behavior.nwb: OK
+2026-12-15 02:32:12,055 [    INFO] [67/179] sub-YT080/sub-YT080_ses-20190505T172413_behavior.nwb: OK
+2026-12-15 02:32:12,815 [    INFO] [68/179] sub-YT085/sub-YT085_ses-20200315T171107_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:32:16,895 [    INFO] [69/179] sub-YT080/sub-YT080_ses-20190510T153518_behavior.nwb: OK
+2026-12-15 02:32:22,935 [    INFO] [70/179] sub-YT085/sub-YT085_ses-20200312T121834_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:32:45,746 [    INFO] [71/179] sub-YT080/sub-YT080_ses-20190511T152414_behavior.nwb: OK
+2026-12-15 02:32:46,146 [    INFO] [72/179] sub-YT080/sub-YT080_ses-20190508T142208_behavior.nwb: OK
+2026-12-15 02:32:51,355 [    INFO] [73/179] sub-YT080/sub-YT080_ses-20190513T160507_behavior.nwb: OK
+2026-12-15 02:32:58,817 [    INFO] [74/179] sub-YT080/sub-YT080_ses-20190509T102122_behavior.nwb: OK
+2026-12-15 02:33:07,999 [    INFO] [75/179] sub-YT080/sub-YT080_ses-20190507T142221_behavior.nwb: OK
+2026-12-15 02:33:15,043 [    INFO] [76/179] sub-YT080/sub-YT080_ses-20190503T160804_behavior.nwb: OK
+2026-12-15 02:33:23,093 [    INFO] [77/179] sub-YT080/sub-YT080_ses-20190827T134914_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:33:44,995 [    INFO] [78/179] sub-YT080/sub-YT080_ses-20190911T145324_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:33:46,003 [    INFO] [79/179] sub-YT080/sub-YT080_ses-20190828T155510_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:34:20,756 [    INFO] [80/179] sub-YT094/sub-YT094_ses-20201228T130552_behavior.nwb: OK
+2026-12-15 02:34:30,526 [    INFO] [81/179] sub-YT095/sub-YT095_ses-20210106T155044_behavior.nwb: OK
+2026-12-15 02:34:33,572 [    INFO] [82/179] sub-YT095/sub-YT095_ses-20210116T150635_behavior.nwb: OK
+2026-12-15 02:34:40,070 [    INFO] [83/179] sub-YT094/sub-YT094_ses-20201231T125158_behavior.nwb: OK
+2026-12-15 02:34:42,614 [    INFO] [84/179] sub-YT095/sub-YT095_ses-20201230T144448_behavior.nwb: OK
+2026-12-15 02:34:43,630 [    INFO] [85/179] sub-YT094/sub-YT094_ses-20210103T165555_behavior.nwb: OK
+2026-12-15 02:34:50,732 [    INFO] [86/179] sub-YT095/sub-YT095_ses-20210108T161504_behavior.nwb: OK
+2026-12-15 02:34:52,496 [    INFO] [87/179] sub-YT094/sub-YT094_ses-20210102T141525_behavior.nwb: OK
+2026-12-15 02:35:14,023 [    INFO] [88/179] sub-YT091/sub-YT091_ses-20201127T160742_behavior.nwb: OK
+2026-12-15 02:35:14,908 [    INFO] [89/179] sub-YT091/sub-YT091_ses-20201126T145115_behavior.nwb: OK
+2026-12-15 02:35:23,651 [    INFO] [90/179] sub-YT095/sub-YT095_ses-20201231T113656_behavior.nwb: OK
+2026-12-15 02:35:36,486 [    INFO] [91/179] sub-YT071/sub-YT071_ses-20190722T161338_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:35:38,138 [    INFO] [92/179] sub-YT091/sub-YT091_ses-20201211T135920_behavior.nwb: OK
+2026-12-15 02:35:43,681 [    INFO] [93/179] sub-YT091/sub-YT091_ses-20201205T110316_behavior.nwb: OK
+2026-12-15 02:35:52,867 [    INFO] [94/179] sub-YT091/sub-YT091_ses-20201209T115313_behavior.nwb: OK
+2026-12-15 02:35:54,667 [    INFO] [95/179] sub-YT071/sub-YT071_ses-20190716T142642_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:35:55,772 [    INFO] [96/179] sub-YT071/sub-YT071_ses-20190721T164850_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:36:07,055 [    INFO] [97/179] sub-YT091/sub-YT091_ses-20201203T113528_behavior.nwb: OK
+2026-12-15 02:36:34,408 [    INFO] [98/179] sub-YT091/sub-YT091_ses-20201208T125220_behavior.nwb: OK
+2026-12-15 02:36:36,509 [    INFO] [99/179] sub-YT091/sub-YT091_ses-20201206T144803_behavior.nwb: OK
+2026-12-15 02:36:38,178 [    INFO] [100/179] sub-YT086/sub-YT086_ses-20200107T152214_behavior.nwb: OK
+2026-12-15 02:36:40,334 [    INFO] [101/179] sub-YT086/sub-YT086_ses-20191218T140610_behavior.nwb: OK
+2026-12-15 02:36:41,425 [    INFO] [102/179] sub-YT091/sub-YT091_ses-20201207T120230_behavior.nwb: OK
+2026-12-15 02:36:44,118 [    INFO] [103/179] sub-YT086/sub-YT086_ses-20191208T174740_behavior.nwb: OK
+2026-12-15 02:36:52,332 [    INFO] [104/179] sub-YT091/sub-YT091_ses-20201124T134308_behavior.nwb: OK
+2026-12-15 02:36:58,952 [    INFO] [105/179] sub-YT086/sub-YT086_ses-20191211T185630_behavior.nwb: OK
+2026-12-15 02:37:14,698 [    INFO] [106/179] sub-YT086/sub-YT086_ses-20200106T174821_behavior.nwb: OK
+2026-12-15 02:37:28,274 [    INFO] [107/179] sub-YT086/sub-YT086_ses-20191206T143744_behavior.nwb: OK
+2026-12-15 02:37:33,131 [    INFO] [108/179] sub-YT086/sub-YT086_ses-20191205T162656_behavior.nwb: OK
+2026-12-15 02:37:36,947 [    INFO] [109/179] sub-YT086/sub-YT086_ses-20191217T154636_behavior.nwb: OK
+2026-12-15 02:37:38,184 [    INFO] [110/179] sub-YT086/sub-YT086_ses-20191209T162152_behavior.nwb: OK
+2026-12-15 02:37:46,620 [    INFO] [111/179] sub-YT086/sub-YT086_ses-20200103T183012_behavior.nwb: OK
+2026-12-15 02:38:01,027 [    INFO] [112/179] sub-YT086/sub-YT086_ses-20200108T171932_behavior.nwb: OK
+2026-12-15 02:38:01,191 [    INFO] [113/179] sub-YT086/sub-YT086_ses-20200320T171513_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:38:05,383 [    INFO] [114/179] sub-YT086/sub-YT086_ses-20200110T155651_behavior.nwb: OK
+2026-12-15 02:38:25,132 [    INFO] [115/179] sub-YT086/sub-YT086_ses-20191231T150132_behavior.nwb: OK
+2026-12-15 02:38:35,935 [    INFO] [116/179] sub-YT086/sub-YT086_ses-20191213T143816_behavior.nwb: OK
+2026-12-15 02:38:38,713 [    INFO] [117/179] sub-YT086/sub-YT086_ses-20191212T143730_behavior.nwb: OK
+2026-12-15 02:38:38,915 [    INFO] [118/179] sub-YT081/sub-YT081_ses-20190504T160522_behavior.nwb: OK
+2026-12-15 02:38:43,086 [    INFO] [119/179] sub-YT081/sub-YT081_ses-20190502T173358_behavior.nwb: OK
+2026-12-15 02:38:43,239 [    INFO] [120/179] sub-YT086/sub-YT086_ses-20200314T181755_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:39:15,223 [    INFO] [121/179] sub-YT081/sub-YT081_ses-20190826T174305_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:39:25,683 [    INFO] [122/179] sub-YT081/sub-YT081_ses-20190827T155544_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:39:26,771 [    INFO] [123/179] sub-YT081/sub-YT081_ses-20190424T165242_behavior.nwb: OK
+2026-12-15 02:39:29,673 [    INFO] [124/179] sub-YT081/sub-YT081_ses-20190429T153029_behavior.nwb: OK
+2026-12-15 02:39:30,671 [    INFO] [125/179] sub-YT081/sub-YT081_ses-20190503T171246_behavior.nwb: OK
+2026-12-15 02:39:31,662 [    INFO] [126/179] sub-YT081/sub-YT081_ses-20190418T162950_behavior.nwb: OK
+2026-12-15 02:39:49,930 [    INFO] [127/179] sub-YT081/sub-YT081_ses-20190419T162559_behavior.nwb: OK
+2026-12-15 02:39:53,910 [    INFO] [128/179] sub-YT081/sub-YT081_ses-20190505T143833_behavior.nwb: OK
+2026-12-15 02:39:55,494 [    INFO] [129/179] sub-YT081/sub-YT081_ses-20190907T155754_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:39:55,773 [    INFO] [130/179] sub-YT081/sub-YT081_ses-20190420T180627_behavior.nwb: OK
+2026-12-15 02:40:14,403 [    INFO] [131/179] sub-YT081/sub-YT081_ses-20190422T152943_behavior.nwb: OK
+2026-12-15 02:40:15,072 [    INFO] [132/179] sub-YT081/sub-YT081_ses-20190425T172642_behavior.nwb: OK
+2026-12-15 02:41:02,063 [    INFO] [133/179] sub-YT053/sub-YT053_ses-20181123T181426_behavior.nwb: OK
+2026-12-15 02:41:02,352 [    INFO] [134/179] sub-YT053/sub-YT053_ses-20181124T193421_behavior.nwb: OK
+2026-12-15 02:41:12,160 [    INFO] [135/179] sub-YT053/sub-YT053_ses-20181127T135801_behavior.nwb: OK
+2026-12-15 02:41:17,899 [    INFO] [136/179] sub-YT053/sub-YT053_ses-20181121T161629_behavior.nwb: OK
+2026-12-15 02:41:18,935 [    INFO] [137/179] sub-YT053/sub-YT053_ses-20181120T143526_behavior.nwb: OK
+2026-12-15 02:41:19,900 [    INFO] [138/179] sub-YT053/sub-YT053_ses-20181116T183158_behavior.nwb: OK
+2026-12-15 02:41:20,255 [    INFO] [139/179] sub-YT053/sub-YT053_ses-20181115T164837_behavior.nwb: OK
+2026-12-15 02:41:33,977 [    INFO] [140/179] sub-YT081/sub-YT081_ses-20190908T172736_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:41:38,036 [    INFO] [141/179] sub-YT053/sub-YT053_ses-20181130T144641_behavior.nwb: OK
+2026-12-15 02:42:21,034 [    INFO] [142/179] sub-YT053/sub-YT053_ses-20181122T162038_behavior.nwb: OK
+2026-12-15 02:42:28,899 [    INFO] [143/179] sub-YT053/sub-YT053_ses-20181207T162317_behavior.nwb: OK
+2026-12-15 02:42:32,966 [    INFO] [144/179] sub-YT053/sub-YT053_ses-20181119T145919_behavior.nwb: OK
+2026-12-15 02:42:34,144 [    INFO] [145/179] sub-YT053/sub-YT053_ses-20181126T174151_behavior.nwb: OK
+2026-12-15 02:42:35,328 [    INFO] [146/179] sub-YT053/sub-YT053_ses-20181204T122637_behavior.nwb: OK
+2026-12-15 02:42:36,373 [    INFO] [147/179] sub-YT053/sub-YT053_ses-20181128T141921_behavior.nwb: OK
+2026-12-15 02:42:51,894 [    INFO] [148/179] sub-YT053/sub-YT053_ses-20181118T160431_behavior.nwb: OK
+2026-12-15 02:42:55,774 [    INFO] [149/179] sub-YT053/sub-YT053_ses-20181206T181055_behavior.nwb: OK
+2026-12-15 02:42:59,522 [    INFO] [150/179] sub-YT092/sub-YT092_ses-20201211T153536_behavior.nwb: OK
+2026-12-15 02:43:01,029 [    INFO] [151/179] sub-YT092/sub-YT092_ses-20201212T131606_behavior.nwb: OK
+2026-12-15 02:43:24,094 [    INFO] [152/179] sub-YT092/sub-YT092_ses-20201214T112243_behavior.nwb: OK
+2026-12-15 02:43:27,256 [    INFO] [153/179] sub-YT092/sub-YT092_ses-20201209T132710_behavior.nwb: OK
+2026-12-15 02:43:30,165 [    INFO] [154/179] sub-YT092/sub-YT092_ses-20201128T131219_behavior.nwb: OK
+2026-12-15 02:43:34,972 [    INFO] [155/179] sub-YT092/sub-YT092_ses-20201126T135531_behavior.nwb: OK
+2026-12-15 02:43:35,751 [    INFO] [156/179] sub-YT093/sub-YT093_ses-20210106T125653_behavior.nwb: OK
+2026-12-15 02:43:44,393 [    INFO] [157/179] sub-EF0151/sub-EF0151_ses-20190430T143817_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:43:50,320 [    INFO] [158/179] sub-EF0151/sub-EF0151_ses-20190506T142516_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:44:19,751 [    INFO] [159/179] sub-YT093/sub-YT093_ses-20210104T111914_behavior.nwb: OK
+2026-12-15 02:44:27,730 [    INFO] [160/179] sub-YT083/sub-YT083_ses-20191210T093505_behavior.nwb: OK
+2026-12-15 02:44:28,666 [    INFO] [161/179] sub-YT083/sub-YT083_ses-20191209T124653_behavior.nwb: OK
+2026-12-15 02:44:37,022 [    INFO] [162/179] sub-YT083/sub-YT083_ses-20191215T144944_behavior.nwb: OK
+2026-12-15 02:44:39,152 [    INFO] [163/179] sub-YT093/sub-YT093_ses-20210103T142711_behavior.nwb: OK
+2026-12-15 02:44:43,544 [    INFO] [164/179] sub-YT083/sub-YT083_ses-20191216T104855_behavior.nwb: OK
+2026-12-15 02:44:48,774 [    INFO] [165/179] sub-YT093/sub-YT093_ses-20210102T122742_behavior.nwb: OK
+2026-12-15 02:45:00,559 [    INFO] [166/179] sub-YT083/sub-YT083_ses-20200123T164814_behavior+ecephys.nwb: 2 issues
+2026-12-15 02:45:04,045 [    INFO] [167/179] sub-YT083/sub-YT083_ses-20191219T114441_behavior.nwb: OK
+2026-12-15 02:45:07,999 [    INFO] [168/179] sub-YT083/sub-YT083_ses-20191222T144759_behavior.nwb: OK
+2026-12-15 02:45:29,401 [    INFO] [169/179] sub-YT083/sub-YT083_ses-20200106T143000_behavior.nwb: OK
+2026-12-15 02:45:30,692 [    INFO] [170/179] sub-YT083/sub-YT083_ses-20191211T142720_behavior.nwb: OK
+2026-12-15 02:45:32,614 [    INFO] [171/179] sub-YT083/sub-YT083_ses-20191218T095459_behavior.nwb: OK
+2026-12-15 02:45:33,044 [    INFO] [172/179] sub-YT083/sub-YT083_ses-20191212T104335_behavior.nwb: OK
+2026-12-15 02:45:38,863 [    INFO] [173/179] sub-YT083/sub-YT083_ses-20191217T132352_behavior.nwb: OK
+2026-12-15 02:45:39,227 [    INFO] [174/179] sub-YT083/sub-YT083_ses-20200108T140747_behavior.nwb: OK
+2026-12-15 02:45:41,015 [    INFO] [175/179] sub-YT083/sub-YT083_ses-20200103T160715_behavior.nwb: OK
+2026-12-15 02:45:48,808 [    INFO] [176/179] sub-YT083/sub-YT083_ses-20191226T115438_behavior.nwb: OK
+2026-12-15 02:45:57,618 [    INFO] [177/179] sub-YT083/sub-YT083_ses-20191206T132732_behavior.nwb: OK
+2026-12-15 02:45:58,600 [    INFO] [178/179] sub-YT083/sub-YT083_ses-20200107T115436_behavior.nwb: OK
+2026-12-15 02:46:08,916 [    INFO] [179/179] sub-YT083/sub-YT083_ses-20191205T130643_behavior.nwb: OK
+2026-12-15 02:46:10,303 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 277
+By severity:
+  WARNING: 98
+  INFO: 179
+By validator:
+  dandi: 179
+  nwbinspector: 98
+By standard:
+  DANDI-LAYOUT: 179
+  N/A: 98
+2026-12-15 02:46:10,304 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.19.45Z-4066.log
+2026-12-15 02:46:11,002 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.46.10Z-45587.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
